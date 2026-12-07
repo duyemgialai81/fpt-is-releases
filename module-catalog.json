@@ -1,6 +1,6 @@
 {
   "catalogVersion": "2.0",
-  "updatedAt": "2026-11-30T17:35:54.072Z",
+  "updatedAt": "2026-12-07T08:11:43.333Z",
   "modules": [
     {
       "moduleId": "module-studio",
@@ -910,23 +910,50 @@
       "moduleId": "cskh-tra-cuu-vdxp",
       "moduleName": "Tra Cứu Liên Thông VDXP (CSKH)",
       "description": "Bộ công cụ tra cứu liên thông VDXP chỉ đọc (GET) cho CSKH: tra danh mục gần 200.000 cơ quan trên trục (cache dùng chung, chặn gọi liên tục 10 phút), tra văn bản gửi đi & diễn biến lượt/mốc, tra văn bản nhận về & hàng đợi kẹt, xem gói edXML đã lược base64 (preview=true) và tạo phiếu chuyển kỹ thuật.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "icon": "file-search",
       "category": "Nghiệp Vụ",
       "author": "FPT-IS",
       "uiKit": "1",
       "main": "main.js",
       "hasBackend": true,
-      "downloadUrl": "https://github.com/duyemgialai81/fpt-is-releases/releases/download/modules-v1/cskh-tra-cuu-vdxp-1.0.0.zip",
-      "lastPublishedAt": "2026-11-30T17:35:53.653Z",
+      "downloadUrl": "https://github.com/duyemgialai81/fpt-is-releases/releases/download/modules-v1/cskh-tra-cuu-vdxp-1.1.0.zip",
+      "lastPublishedAt": "2026-12-07T08:11:43.332Z",
       "publishHistory": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-07T08:11:43.333Z",
+          "source": "zip",
+          "author": "FPT-IS"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-11-30T17:35:53.653Z",
           "source": "zip",
           "author": "FPT-IS"
         }
-      ]
+      ],
+      "uiSchema": {
+        "moduleId": "cskh-tra-cuu-vdxp",
+        "moduleName": "Tra Cứu Liên Thông VDXP (CSKH)",
+        "description": "Bộ công cụ tra cứu liên thông VDXP chỉ đọc (GET) cho CSKH: tra danh mục gần 200.000 cơ quan trên trục (cache dùng chung, chặn gọi liên tục 10 phút), tra văn bản gửi đi & diễn biến lượt/mốc, tra văn bản nhận về & hàng đợi kẹt, xem gói edXML đã lược base64 (preview=true) và tạo phiếu chuyển kỹ thuật.",
+        "action": "process-task",
+        "submitText": "🚀 Bắt Đầu Thực Thi [process-task]",
+        "fields": [
+          {
+            "id": "taskId",
+            "label": "Mã Tác Vụ",
+            "type": "text",
+            "defaultValue": "TASK-001"
+          },
+          {
+            "id": "text",
+            "label": "Nội Dung Xử Lý",
+            "type": "textarea",
+            "defaultValue": "Dữ liệu mẫu"
+          }
+        ]
+      }
     }
   ]
 }
