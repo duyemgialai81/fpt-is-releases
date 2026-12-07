@@ -1,6 +1,6 @@
 {
   "catalogVersion": "2.0",
-  "updatedAt": "2026-12-07T08:12:28.409Z",
+  "updatedAt": "2026-12-07T08:15:40.891Z",
   "modules": [
     {
       "moduleId": "module-studio",
@@ -918,8 +918,14 @@
       "main": "main.js",
       "hasBackend": true,
       "downloadUrl": "https://github.com/duyemgialai81/fpt-is-releases/releases/download/modules-v1/cskh-tra-cuu-vdxp-1.1.0.zip",
-      "lastPublishedAt": "2026-12-07T08:12:28.409Z",
+      "lastPublishedAt": "2026-12-07T08:15:40.352Z",
       "publishHistory": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-07T08:15:40.352Z",
+          "source": "zip",
+          "author": "FPT-IS"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-07T08:12:28.409Z",
