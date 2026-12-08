@@ -25,7 +25,7 @@
           "gold": 1454,
           "xu": 28,
           "level": 3,
-          "exp": 17,
+          "exp": 25,
           "expToNext": 480
         },
         "home": {
@@ -291,16 +291,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 9,
-                "cropId": "ngo",
-                "matureAt": "2026-11-23T04:32:25.221Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "lua",
+                "lastGrowSeconds": 360,
+                "cycleNo": 10
               }
             },
             {
@@ -443,21 +440,18 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 1,
-                "cropId": "rau_muong",
-                "matureAt": "2026-11-23T04:32:47.406Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "la",
+                "lastGrowSeconds": 240,
+                "cycleNo": 2
               }
             }
           ],
           "bag": [],
-          "serverTime": "2026-12-08T02:22:23.359Z",
+          "serverTime": "2026-12-08T02:22:27.397Z",
           "layoutTemplate": "trung_a",
           "region": "trung",
           "scenery": {
@@ -470,7 +464,7 @@
         "storage": {
           "ham": {
             "level": 0,
-            "used": 188,
+            "used": 204,
             "capacity": 222,
             "items": [
               {
@@ -479,11 +473,11 @@
               },
               {
                 "itemId": "ngo",
-                "qty": 114
+                "qty": 122
               },
               {
                 "itemId": "rau_muong",
-                "qty": 4
+                "qty": 12
               }
             ],
             "nextUpgrade": [
@@ -3113,7 +3107,7 @@
               {
                 "tier": 1,
                 "threshold": 100,
-                "progress": 32,
+                "progress": 34,
                 "reward": {
                   "gold": 200,
                   "exp": 50
@@ -3125,7 +3119,7 @@
               {
                 "tier": 2,
                 "threshold": 1000,
-                "progress": 32,
+                "progress": 34,
                 "reward": {
                   "gold": 500,
                   "exp": 150
@@ -3137,7 +3131,7 @@
               {
                 "tier": 3,
                 "threshold": 10000,
-                "progress": 32,
+                "progress": 34,
                 "reward": {
                   "gold": 1500,
                   "exp": 400
@@ -4119,7 +4113,7 @@
         "marketNewspaper": [],
         "userId": "6d6f6617-ea76-4064-bf05-f45be5de2656"
       },
-      "lastLoginAt": 1796696543890,
+      "lastLoginAt": 1796696547484,
       "host": "DoJadeRoy"
     }
   },
@@ -4131,10 +4125,10 @@
       "gold": 1454,
       "level": 3,
       "host": "DoJadeRoy",
-      "updatedAt": 1796696543895
+      "updatedAt": 1796696547484
     }
   ],
   "presence": {},
   "market": {},
-  "updatedAt": "2026-12-08T02:22:23.895Z"
+  "updatedAt": "2026-12-08T02:22:27.484Z"
 }
