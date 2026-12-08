@@ -25,7 +25,7 @@
           "gold": 1454,
           "xu": 28,
           "level": 3,
-          "exp": 25,
+          "exp": 46,
           "expToNext": 480
         },
         "home": {
@@ -225,16 +225,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 13,
-                "cropId": "ngo",
-                "matureAt": "2026-11-23T04:32:19.414Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "lua",
+                "lastGrowSeconds": 360,
+                "cycleNo": 14
               }
             },
             {
@@ -247,16 +244,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 13,
-                "cropId": "rau_muong",
-                "matureAt": "2026-11-23T04:32:21.356Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "la",
+                "lastGrowSeconds": 240,
+                "cycleNo": 14
               }
             },
             {
@@ -269,16 +263,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 7,
-                "cropId": "rau_muong",
-                "matureAt": "2026-11-23T04:32:23.439Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "la",
+                "lastGrowSeconds": 240,
+                "cycleNo": 8
               }
             },
             {
@@ -355,16 +346,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 1,
-                "cropId": "lua",
-                "matureAt": "2026-11-23T04:32:39.468Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "lua",
+                "lastGrowSeconds": 300,
+                "cycleNo": 2
               }
             },
             {
@@ -396,16 +384,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 1,
-                "cropId": "rau_muong",
-                "matureAt": "2026-11-23T04:32:42.756Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "la",
+                "lastGrowSeconds": 240,
+                "cycleNo": 2
               }
             },
             {
@@ -418,16 +403,13 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "MATURE",
+                "state": "EMPTY",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "fertCutLeftSec": 7200,
-                "cycleNo": 1,
-                "cropId": "rau_muong",
-                "matureAt": "2026-11-23T04:32:41.046Z",
-                "yieldExpected": 8,
-                "yieldRemaining": 8
+                "lastFamily": "la",
+                "lastGrowSeconds": 240,
+                "cycleNo": 2
               }
             },
             {
@@ -451,7 +433,7 @@
             }
           ],
           "bag": [],
-          "serverTime": "2026-12-08T02:22:27.397Z",
+          "serverTime": "2026-12-08T02:22:30.467Z",
           "layoutTemplate": "trung_a",
           "region": "trung",
           "scenery": {
@@ -464,20 +446,20 @@
         "storage": {
           "ham": {
             "level": 0,
-            "used": 204,
-            "capacity": 222,
+            "used": 252,
+            "capacity": 272,
             "items": [
               {
                 "itemId": "lua",
-                "qty": 70
+                "qty": 78
               },
               {
                 "itemId": "ngo",
-                "qty": 122
+                "qty": 130
               },
               {
                 "itemId": "rau_muong",
-                "qty": 12
+                "qty": 44
               }
             ],
             "nextUpgrade": [
@@ -3107,7 +3089,7 @@
               {
                 "tier": 1,
                 "threshold": 100,
-                "progress": 34,
+                "progress": 40,
                 "reward": {
                   "gold": 200,
                   "exp": 50
@@ -3119,7 +3101,7 @@
               {
                 "tier": 2,
                 "threshold": 1000,
-                "progress": 34,
+                "progress": 40,
                 "reward": {
                   "gold": 500,
                   "exp": 150
@@ -3131,7 +3113,7 @@
               {
                 "tier": 3,
                 "threshold": 10000,
-                "progress": 34,
+                "progress": 40,
                 "reward": {
                   "gold": 1500,
                   "exp": 400
@@ -4113,7 +4095,7 @@
         "marketNewspaper": [],
         "userId": "6d6f6617-ea76-4064-bf05-f45be5de2656"
       },
-      "lastLoginAt": 1796696547484,
+      "lastLoginAt": 1796696550805,
       "host": "DoJadeRoy"
     }
   },
@@ -4125,10 +4107,10 @@
       "gold": 1454,
       "level": 3,
       "host": "DoJadeRoy",
-      "updatedAt": 1796696547484
+      "updatedAt": 1796696550805
     }
   ],
   "presence": {},
   "market": {},
-  "updatedAt": "2026-12-08T02:22:27.484Z"
+  "updatedAt": "2026-12-08T02:22:30.805Z"
 }
