@@ -238,13 +238,17 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "EMPTY",
+                "state": "GROWING",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "lastFamily": "la",
-                "lastGrowSeconds": 240,
-                "cycleNo": 14
+                "fertCutLeftSec": 7200,
+                "cycleNo": 15,
+                "cropId": "rau_muong",
+                "stage": 0,
+                "stageEndsAt": "2026-12-08T02:23:41.506Z",
+                "matureAt": "2026-12-08T02:24:26.506Z",
+                "yieldExpected": 8
               }
             },
             {
@@ -455,7 +459,7 @@
             }
           ],
           "bag": [],
-          "serverTime": "2026-12-08T02:22:54.238Z",
+          "serverTime": "2026-12-08T02:22:57.239Z",
           "layoutTemplate": "trung_a",
           "region": "trung",
           "scenery": {
@@ -468,7 +472,7 @@
         "storage": {
           "ham": {
             "level": 0,
-            "used": 254,
+            "used": 252,
             "capacity": 272,
             "items": [
               {
@@ -481,7 +485,7 @@
               },
               {
                 "itemId": "rau_muong",
-                "qty": 38
+                "qty": 36
               }
             ],
             "nextUpgrade": [
@@ -4117,7 +4121,7 @@
         "marketNewspaper": [],
         "userId": "6d6f6617-ea76-4064-bf05-f45be5de2656"
       },
-      "lastLoginAt": 1796696574426,
+      "lastLoginAt": 1796696577473,
       "host": "DoJadeRoy"
     }
   },
@@ -4129,10 +4133,10 @@
       "gold": 1454,
       "level": 3,
       "host": "DoJadeRoy",
-      "updatedAt": 1796696574427
+      "updatedAt": 1796696577473
     }
   ],
   "presence": {},
   "market": {},
-  "updatedAt": "2026-12-08T02:22:54.427Z"
+  "updatedAt": "2026-12-08T02:22:57.473Z"
 }
