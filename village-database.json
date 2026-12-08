@@ -22,10 +22,10 @@
           ]
         },
         "wallet": {
-          "gold": 1454,
+          "gold": 1541,
           "xu": 28,
           "level": 3,
-          "exp": 54,
+          "exp": 119,
           "expToNext": 480
         },
         "home": {
@@ -471,7 +471,7 @@
             }
           ],
           "bag": [],
-          "serverTime": "2026-12-08T02:23:08.187Z",
+          "serverTime": "2026-12-08T02:23:13.492Z",
           "layoutTemplate": "trung_a",
           "region": "trung",
           "scenery": {
@@ -484,16 +484,16 @@
         "storage": {
           "ham": {
             "level": 0,
-            "used": 246,
+            "used": 222,
             "capacity": 272,
             "items": [
               {
                 "itemId": "lua",
-                "qty": 78
+                "qty": 66
               },
               {
                 "itemId": "ngo",
-                "qty": 138
+                "qty": 126
               },
               {
                 "itemId": "rau_muong",
@@ -3055,7 +3055,7 @@
               "minLevel": 1,
               "event": "TRUCK_DELIVER",
               "count": 3,
-              "progress": 1,
+              "progress": 2,
               "reward": {
                 "gold": 250,
                 "exp": 50
@@ -3256,7 +3256,7 @@
               {
                 "tier": 1,
                 "threshold": 20,
-                "progress": 1,
+                "progress": 2,
                 "reward": {
                   "gold": 200,
                   "exp": 50
@@ -3268,7 +3268,7 @@
               {
                 "tier": 2,
                 "threshold": 200,
-                "progress": 1,
+                "progress": 2,
                 "reward": {
                   "gold": 500,
                   "exp": 150
@@ -3280,7 +3280,7 @@
               {
                 "tier": 3,
                 "threshold": 2000,
-                "progress": 1,
+                "progress": 2,
                 "reward": {
                   "gold": 1500,
                   "exp": 400
@@ -3789,16 +3789,16 @@
               "lines": [
                 {
                   "itemId": "lua",
-                  "qty": 12
+                  "qty": 4
                 },
                 {
                   "itemId": "ngo",
-                  "qty": 12,
+                  "qty": 8,
                   "wave": true
                 }
               ],
-              "rewardGold": 87,
-              "rewardExp": 65
+              "rewardGold": 69,
+              "rewardExp": 52
             },
             {
               "slot": 1,
@@ -4133,7 +4133,7 @@
         "marketNewspaper": [],
         "userId": "6d6f6617-ea76-4064-bf05-f45be5de2656"
       },
-      "lastLoginAt": 1796696588255,
+      "lastLoginAt": 1796696593629,
       "host": "DoJadeRoy"
     }
   },
@@ -4142,13 +4142,13 @@
       "id": "nông dân fpt-is",
       "name": "Nông Dân FPT-IS",
       "farmName": "Nông Dân FPT-IS Nông Trại",
-      "gold": 1454,
+      "gold": 1541,
       "level": 3,
       "host": "DoJadeRoy",
-      "updatedAt": 1796696588255
+      "updatedAt": 1796696593629
     }
   ],
   "presence": {},
   "market": {},
-  "updatedAt": "2026-12-08T02:23:08.255Z"
+  "updatedAt": "2026-12-08T02:23:13.629Z"
 }
