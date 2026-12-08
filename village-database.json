@@ -257,13 +257,17 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "EMPTY",
+                "state": "GROWING",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "lastFamily": "la",
-                "lastGrowSeconds": 240,
-                "cycleNo": 8
+                "fertCutLeftSec": 7200,
+                "cycleNo": 9,
+                "cropId": "rau_muong",
+                "stage": 0,
+                "stageEndsAt": "2026-12-08T02:23:39.057Z",
+                "matureAt": "2026-12-08T02:24:24.057Z",
+                "yieldExpected": 8
               }
             },
             {
@@ -276,13 +280,17 @@
               "level": 1,
               "stored": false,
               "field": {
-                "state": "EMPTY",
+                "state": "GROWING",
                 "soilTier": 0,
                 "problems": [],
                 "fertilizedThisCycle": false,
-                "lastFamily": "lua",
-                "lastGrowSeconds": 360,
-                "cycleNo": 10
+                "fertCutLeftSec": 7200,
+                "cycleNo": 11,
+                "cropId": "rau_muong",
+                "stage": 0,
+                "stageEndsAt": "2026-12-08T02:23:37.427Z",
+                "matureAt": "2026-12-08T02:24:22.427Z",
+                "yieldExpected": 8
               }
             },
             {
@@ -447,7 +455,7 @@
             }
           ],
           "bag": [],
-          "serverTime": "2026-12-08T02:22:50.840Z",
+          "serverTime": "2026-12-08T02:22:54.238Z",
           "layoutTemplate": "trung_a",
           "region": "trung",
           "scenery": {
@@ -460,7 +468,7 @@
         "storage": {
           "ham": {
             "level": 0,
-            "used": 258,
+            "used": 254,
             "capacity": 272,
             "items": [
               {
@@ -473,7 +481,7 @@
               },
               {
                 "itemId": "rau_muong",
-                "qty": 42
+                "qty": 38
               }
             ],
             "nextUpgrade": [
@@ -4109,7 +4117,7 @@
         "marketNewspaper": [],
         "userId": "6d6f6617-ea76-4064-bf05-f45be5de2656"
       },
-      "lastLoginAt": 1796696571076,
+      "lastLoginAt": 1796696574426,
       "host": "DoJadeRoy"
     }
   },
@@ -4121,10 +4129,10 @@
       "gold": 1454,
       "level": 3,
       "host": "DoJadeRoy",
-      "updatedAt": 1796696571076
+      "updatedAt": 1796696574427
     }
   ],
   "presence": {},
   "market": {},
-  "updatedAt": "2026-12-08T02:22:51.076Z"
+  "updatedAt": "2026-12-08T02:22:54.427Z"
 }
